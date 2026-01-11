@@ -1,4 +1,4 @@
-jupyterlab==4.2.5
+jupyterlab==4.4.8
 matplotlib==3.7.1
 pandas==2.0.1
 numpy==1.23.5
